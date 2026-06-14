@@ -129,6 +129,7 @@ Za podpisovanje se je potrebno prijaviti s privatnim ključem</string>
     <string name="clink_offer_amount_sats">Vsote(sat)</string>
     <string name="clink_offer_invalid_amount"></string>
     <string name="pay">Plačaj</string>
+    <string name="send_payment_cashu_balance">Za tega prejemnika je na voljo: %1$s satov</string>
     <string name="lightning_tips">Lightning napitnine</string>
     <string name="note_to_receiver">Sporočilo prejemniku</string>
     <string name="thank_you_so_much">Najlepša hvala!</string>
